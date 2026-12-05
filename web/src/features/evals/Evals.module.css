@@ -1,0 +1,10 @@
+.wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: var(--s6); align-items: start; }
+@media (max-width: 860px) { .wrap { grid-template-columns: 1fr; } }
+.copy { display: grid; gap: var(--s4); color: var(--ink-soft); max-width: 52ch; }
+.copy strong { color: var(--ink); }
+.table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius-card); overflow: hidden; font-size: var(--step--1); }
+.caption { text-align: left; padding: var(--s3) var(--s4); color: var(--ink-soft); caption-side: top; }
+.table th, .table td { padding: var(--s2) var(--s4); border-top: 1px solid var(--rule); text-align: right; }
+.table th[scope="row"], .table thead th:first-child { text-align: left; font-weight: 600; }
+.table thead th { color: var(--ink-faint); font-weight: 500; }
+.flag { background: var(--llm-tint); }

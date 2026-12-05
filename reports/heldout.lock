@@ -1,0 +1,32 @@
+{
+ "locked_at": "2026-12-05T17:09:54+00:00",
+ "report": "23bb1ad2eeb33bc4cf439a52956fb53e70b871025a974110761247f12d52701c",
+ "decision_files": {
+  "configs/lab.yml": "6ec627348247ab74dd440791cef8d4de543a87629d9a1a1e11e5244818de12c0",
+  "configs/evals.yml": "b65d0dcd9c76ca72a485b2dc8d82942962f1481814b758889447e2bc01a72621",
+  "configs/campaigns/beat-lab.yml": "206bafce634e7a7ad55c9366bf4c8ddc6e3a57e18201caa67812766f8c242179",
+  "configs/campaigns/fitness-coach.yml": "c16595f4fdbbe3bf431c73526bd2c3afc76d978e1585ebb5de7d0104866d2f6a",
+  "configs/campaigns/glow-skincare.yml": "d2330b628956b1ab204f04239c6c9d8dc7b10b469ee759b468d21a37dddaed43",
+  "configs/campaigns/thread-studio.yml": "b4cd36ccd8930e744db7f693c651a98df3fe562e78eac997bfe672ff75033c10",
+  "configs/campaigns/wander-presets.yml": "0ded5cdefc3414d4e457b9d0750648b5aae0564617e75027a57a79aee4995a99",
+  "configs/campaigns/weeknight-kitchen.yml": "f735a880d8e771d600f61b601208fd3c3bfbf9227f8b543ee46ee9898ad0147d",
+  "src/cac/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/cac/compiler/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/cac/compiler/compile.py": "6aed5354e577967fb3cdf7e9b0c33d24073486a8b84ad3a4980211eb4963f0b6",
+  "src/cac/compiler/guard.py": "b35727c8f3616ecce2d5a12a22219fb9c3c9c217a8dde7b26f054457d27f2de6",
+  "src/cac/compiler/synth.py": "b2559575f7ad98336d5ca8998ce882052a3f7403db7a1cf87cc7d22f447c0d65",
+  "src/cac/lab/study.py": "4477eb3c18d72a58aae978e259e8d306ce5d5637a57a33e800afe665e16d3d59",
+  "src/cac/llm.py": "cbc38713e601187808ef858afbde4f4264db99a6330c26023f5735fe8be643df",
+  "src/cac/paths.py": "745b9c169e298d433f53e27a360f6f28a070050879335e9e59d5c5689cc6b558",
+  "src/cac/retrieve/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/cac/retrieve/index.py": "7d62abf2aca962cf0bce281a65d48341779119a179d91a43801bac61218c6646",
+  "src/cac/runtime/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/cac/runtime/designs.py": "924ec32365ceb8d1e9b9a8e012d7452bf95bb7889f6bb1d7ccefca410a98fd21",
+  "src/cac/runtime/sim.py": "a4fbd02472d37f0758bb140c1d9aa45d92daf191961539ac64e20e8d2c3d2bc3",
+  "src/cac/spec.py": "93b0dc4fc85d747e824333ba1ce08270758c1982688f1204cbf4cb6b5a65bff2",
+  "src/cac/world/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/cac/world/followers.py": "32a926f58867febcb62a132f88867b4699aed08c6874dbcf6586b65ff5016a4c",
+  "src/cac/world/outcomes.py": "8e04ce1aca4d8eae06b551c78a92a8b42297486a314d8f92c0967e1888ff6c93",
+  "src/cac/world/phrasing.py": "6828ccdbccc3f71f66cb84c5febac60340dd09a21102b51a92b516dc60a0c046"
+ }
+}

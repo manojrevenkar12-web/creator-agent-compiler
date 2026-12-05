@@ -29,7 +29,10 @@ def pct(v, d: int = 1) -> str:
 
 
 def eur(v, d: int = 0) -> str:
-    return "–" if v is None else f"€{v:,.{d}f}"
+    if v is None:
+        return "–"
+    sign = "−" if v < -0.5 * 10 ** -d else ""
+    return f"{sign}€{abs(v):,.{d}f}"
 
 
 def num(v, d: int = 2) -> str:
@@ -214,6 +217,9 @@ def build() -> dict:
         "x_keyword": f"{m['compiled']['net_eur_per_1k'] / m['keyword_flow']['net_eur_per_1k']:.1f}",
         "d_llm": eur(p["compiled_vs_llm"]["mean"]), "d_llm_lo": eur(p["compiled_vs_llm"]["lo"]), "d_llm_hi": eur(p["compiled_vs_llm"]["hi"]),
         "llm_share": pct(m["compiled"]["llm_share"], 0), "spend_cut": pct(1 - m["compiled"]["llm_cost_per_1k"] / m["llm_every_turn"]["llm_cost_per_1k"], 0),
+        "dev_d_llm": eur(dev["paired"]["compiled_vs_llm"]["mean"]), "dev_d_llm_lo": eur(dev["paired"]["compiled_vs_llm"]["lo"]),
+        "dev_d_llm_hi": eur(dev["paired"]["compiled_vs_llm"]["hi"]),
+        "dev_c_wrong": pct(dev["designs"]["compiled"]["wrong_rate"], 2), "dev_l_wrong": pct(dev["designs"]["llm_every_turn"]["wrong_rate"], 2),
         "c_wrong": pct(m["compiled"]["wrong_rate"], 2), "l_wrong": pct(m["llm_every_turn"]["wrong_rate"], 2),
         "ng_viol": pct(m["llm_no_guard"]["violation_rate"], 1), "guard_eur": eur(p["guard_llm"]["mean"]),
         "prio_eur": eur(p["priority_vs_fifo_viral"]["mean"]), "tune_eur": eur(p["compiled_vs_untuned"]["mean"]),

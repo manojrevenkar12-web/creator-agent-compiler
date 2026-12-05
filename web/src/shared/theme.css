@@ -1,0 +1,46 @@
+:root {
+  /* surfaces and ink */
+  --paper: #eef1ec;
+  --card: #fafbf8;
+  --ink: #16201c;
+  --ink-soft: #46524d;
+  --ink-faint: #6c7772;
+  --rule: #d7ddd6;
+  --rule-strong: #b9c2ba;
+  /* series: validated for colour-vision deficiency and contrast on --card */
+  --today: #4f5bd5;   /* keyword flow, and the team inbox */
+  --llm: #c45a10;     /* the LLM */
+  --code: #008f72;    /* the compiled, deterministic path */
+  --today-tint: #e5e7f8;
+  --llm-tint: #f6e5d8;
+  --code-tint: #d6efe8;
+  --bad: #b42318;
+  /* type */
+  --display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --body: "Figtree Variable", system-ui, sans-serif;
+  --step--1: 0.84rem;
+  --step-0: 1rem;
+  --step-1: 1.2rem;
+  --step-2: 1.6rem;
+  --step-3: 2.3rem;
+  --step-4: clamp(2.6rem, 5.4vw, 4.4rem);
+  /* space and shape */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px;
+  --radius-chip: 999px;
+  --radius-card: 14px;
+  --radius-bubble: 18px;
+  --measure: 68ch;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --dur-quick: 180ms;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font-family: var(--body); font-size: var(--step-0); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--display); font-weight: 650; letter-spacing: -0.02em; line-height: 1.08; margin: 0; }
+p { margin: 0; }
+a { color: inherit; }
+button, input { font: inherit; }
+:focus-visible { outline: 2px solid var(--code); outline-offset: 2px; border-radius: 4px; }
+.num { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

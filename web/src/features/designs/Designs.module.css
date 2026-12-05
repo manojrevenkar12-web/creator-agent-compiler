@@ -1,0 +1,25 @@
+.fig { margin: 0; background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius-card); padding: var(--s5) var(--s6); display: grid; gap: var(--s4); }
+.picker { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--s2); }
+.legend { font-size: var(--step--1); color: var(--ink-faint); margin-bottom: var(--s2); width: 100%; }
+.picker label { border: 1px solid var(--rule-strong); border-radius: var(--radius-chip); padding: var(--s1) var(--s4); cursor: pointer; font-size: var(--step--1); }
+.picker label:focus-within { outline: 2px solid var(--code); outline-offset: 2px; }
+.picker input { position: absolute; opacity: 0; pointer-events: none; }
+.picker .on { background: var(--ink); color: var(--card); border-color: var(--ink); }
+.note { color: var(--ink-soft); font-size: var(--step--1); max-width: var(--measure); }
+.rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.row { display: grid; grid-template-columns: 15rem minmax(0, 1fr) 6.5rem; align-items: center; gap: var(--s4); padding: var(--s2) 0; border-bottom: 1px solid var(--rule); }
+.lead .name { font-weight: 700; }
+.name { font-size: var(--step--1); }
+.track { position: relative; height: 18px; }
+.track::before { content: ""; position: absolute; inset: 50% 0 auto; height: 1px; background: var(--rule-strong); }
+.whisker { position: absolute; top: 50%; height: 2px; transform: translateY(-50%); background: var(--ink-faint); }
+.dot { position: absolute; top: 50%; width: 14px; height: 14px; border-radius: 50%; transform: translate(-50%, -50%); box-shadow: 0 0 0 2px var(--card); }
+.value { text-align: right; font-size: var(--step--1); }
+.today { background: var(--today); }
+.llm { background: var(--llm); }
+.code { background: var(--code); }
+.key { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s5); font-size: var(--step--1); color: var(--ink-soft); }
+.key li { display: flex; align-items: center; gap: var(--s2); }
+.sw { width: 12px; height: 12px; border-radius: 50%; }
+.whiskerKey { width: 18px; height: 2px; background: var(--ink-faint); }
+@media (max-width: 720px) { .row { grid-template-columns: 1fr 5.5rem; } .track { grid-column: 1 / -1; grid-row: 2; } }

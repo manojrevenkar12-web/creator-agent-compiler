@@ -1,0 +1,22 @@
+.wrap { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: var(--s5); align-items: start; }
+@media (max-width: 860px) { .wrap { grid-template-columns: 1fr; } }
+.fig { margin: 0; background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius-card); padding: var(--s4) var(--s5); }
+.fig svg { width: 100%; height: auto; display: block; }
+.grid { stroke: var(--rule); stroke-width: 1; }
+.tick { fill: var(--ink-faint); font-size: 11px; font-family: var(--body); }
+.bar { fill: var(--today-tint); }
+.cap { stroke: var(--ink); stroke-dasharray: 4 4; stroke-width: 1.2; }
+.capLabel { fill: var(--ink); font-size: 12px; font-weight: 600; font-family: var(--body); }
+.sent { fill: none; stroke: var(--code); stroke-width: 2; }
+.backlog { fill: none; stroke: var(--llm); stroke-width: 2; }
+.key { display: flex; flex-wrap: wrap; gap: var(--s5); font-size: var(--step--1); color: var(--ink-soft); margin-top: var(--s2); }
+.key span { display: flex; align-items: center; gap: var(--s2); }
+.key i { display: inline-block; width: 16px; height: 10px; border-radius: 2px; }
+.kBar { background: var(--today-tint); }
+.kSent { background: var(--code); height: 2px !important; }
+.kBacklog { background: var(--llm); height: 2px !important; }
+.facts { margin: 0; display: grid; gap: var(--s4); }
+.facts div { border-left: 3px solid var(--rule-strong); padding-left: var(--s4); }
+.facts dt { font-size: var(--step--1); color: var(--ink-soft); }
+.facts dd { margin: 0; font-family: var(--display); font-size: var(--step-2); font-weight: 650; }
+.facts p { font-size: var(--step--1); color: var(--ink-faint); }
