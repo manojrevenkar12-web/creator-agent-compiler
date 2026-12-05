@@ -1,0 +1,91 @@
+# Pre-registered on the development creators (seeds 1-3, both scenarios) before the held-out creators ran.
+# `cac check` evaluates these on reports/heldout.json once it exists.
+checks:
+  - id: beats_llm_every_turn
+    owner: agents
+    claim: The compiled agent earns more per 1,000 messages than sending every message to the LLM (95% CI above zero).
+    metric: paired.compiled_vs_llm.lo
+    op: gt
+    value: 0
+  - id: cuts_llm_spend
+    owner: platform
+    claim: The compiled agent spends at most 45% of what the LLM-on-every-message design spends on LLM calls.
+    metric: designs.compiled.llm_cost_per_1k
+    ratio_to: designs.llm_every_turn.llm_cost_per_1k
+    op: le
+    value: 0.45
+  - id: mostly_deterministic
+    owner: agents
+    claim: At least half of all messages are answered without an LLM call.
+    metric: designs.compiled.det_share
+    op: ge
+    value: 0.50
+  - id: fewer_wrong_answers
+    owner: agents
+    claim: The compiled agent gives at most 60% as many wrong answers as the LLM on every message.
+    metric: designs.compiled.wrong_rate
+    ratio_to: designs.llm_every_turn.wrong_rate
+    op: le
+    value: 0.60
+  - id: no_rule_violations
+    owner: trust
+    claim: With the guard, at most 1 message in 1,000 breaks a creator's rule.
+    metric: designs.compiled.violation_rate
+    op: le
+    value: 0.001
+  - id: guard_pays_for_itself
+    owner: trust
+    claim: The guard adds value per 1,000 messages to the compiled agent (95% CI above zero).
+    metric: paired.guard_compiled.lo
+    op: gt
+    value: 0
+  - id: beats_keyword_flow
+    owner: product
+    claim: The compiled agent earns at least twice as much per 1,000 messages as today's keyword flow.
+    metric: designs.compiled.net_eur_per_1k
+    ratio_to: designs.keyword_flow.net_eur_per_1k
+    op: ge
+    value: 2.0
+  - id: tuning_helps
+    owner: agents
+    claim: Tuning the thresholds on synthetic wording earns more than the defaults, on average.
+    metric: paired.compiled_vs_untuned.mean
+    op: gt
+    value: 0
+  - id: priority_helps_in_spikes
+    owner: platform
+    claim: In a viral spike, replying to the most valuable comments first earns more than arrival order (95% CI above zero).
+    metric: paired.priority_vs_fifo_viral.lo
+    op: gt
+    value: 0
+  - id: instant_dm_replies
+    owner: platform
+    claim: Half of all DM replies leave within 50 ms of the message arriving.
+    metric: designs.compiled.dm_reply_p50_s
+    op: le
+    value: 0.05
+  - id: right_first_time
+    owner: agents
+    claim: At least 95% of messages get the right first action.
+    metric: designs.compiled.correct_rate
+    op: ge
+    value: 0.95
+  - id: proxy_ranks_designs
+    owner: evals
+    claim: The label-free reaction score ranks the designs like the true value does (Kendall tau at least 0.5).
+    metric: proxy.tau_mean
+    op: ge
+    value: 0.5
+  - id: proxy_misses_rule_breaks
+    owner: evals
+    claim: The reaction score cannot see rule breaks - it rates the unguarded LLM as good as the guarded one in most runs.
+    metric: proxy.blind_spot_share
+    op: ge
+    value: 0.5
+  - id: gap_grows_when_llm_is_worse
+    owner: agents
+    claim: If the LLM were 20% less accurate, the compiled agent would earn at least 10% more than the LLM on every message.
+    metric: sensitivity.0.compiled
+    ratio_to: sensitivity.0.llm_every_turn
+    op: ge
+    value: 1.10

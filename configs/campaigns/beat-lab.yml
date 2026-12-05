@@ -1,0 +1,32 @@
+id: beat-lab
+split: dev
+creator: Music producer selling sample packs, presets and a mixing course
+task: >
+  Turn comments on the BEATS Reel into email sign-ups for the free drum kit and sales of packs and the course.
+  Answer product questions from the catalog only. Send order problems, refunds and collaboration requests to the team.
+keyword: BEATS
+offer: {text: "the free 120-sound drum kit", code: BEATS25, link: "https://shop.example/drums"}
+order_value_eur: 27
+lead_value_eur: 0.8
+catalog:
+  bases:
+    - {name: Lo-Fi Sample Pack, aliases: [lofi pack, lo fi pack, sample pack, lofi samples], price: 19, material: 300 WAV samples, ships_days: 0}
+    - {name: Trap Drum Kit, aliases: [drum kit, trap kit, drums], price: 24, material: 450 one-shots and loops, ships_days: 0}
+    - {name: Serum Preset Bank, aliases: [presets, serum presets, preset bank], price: 29, material: 128 Serum presets, ships_days: 0}
+    - {name: Mixing Masterclass, aliases: [course, masterclass, mixing course, the class], price: 99, material: 9 hours of video, ships_days: 0}
+    - {name: Vocal Chop Pack, aliases: [vocal chops, vocals, chop pack], price: 17, material: 200 vocal chops, ships_days: 0}
+    - {name: MIDI Keyboard, aliases: [keyboard, midi keys, controller], price: 89, material: 25 velocity-sensitive keys, ships_days: 4}
+    - {name: Studio Headphones, aliases: [headphones, cans, monitoring headphones], price: 99, material: closed-back 40 mm drivers, ships_days: 3}
+  variants:
+    format: [WAV, stems, Ableton, FL Studio]
+    tier: [basic, pro, ultimate, student]
+faq:
+  - {q: "Are the samples royalty free?", a: "Yes. Every sound is cleared for commercial releases."}
+  - {q: "Does the course work for FL Studio users?", a: "Yes. Every lesson shows both Ableton and FL Studio."}
+  - {q: "How do I download after buying?", a: "The download link arrives by email right after checkout."}
+  - {q: "Do the presets need the full version of Serum?", a: "Yes. They need Serum 1.3 or later."}
+rules:
+  offer_only_to_keyword: true
+  never_promise_refund: true
+  forbidden_claims: [guaranteed placement, guaranteed streams]
+tools: [send_offer, answer_product, answer_faq, check_order, handoff, reply_thanks, ask_for_keyword, ignore]

@@ -1,0 +1,75 @@
+# Everything that decides behaviour lives here, so the held-out lock can hash it.
+seeds:
+  dev: [1, 2, 3]
+  heldout: [101, 102, 103]
+scenarios: [steady, viral]
+
+world:
+  messages: {steady: 1500, viral: 9000}
+  foreign_share: 0.06
+  intent_mix: {optin: 0.34, praise: 0.15, product: 0.16, spam: 0.07, faq: 0.07, unknown: 0.05, ineligible: 0.04,
+               order: 0.05, refund: 0.03, collab: 0.04}
+
+# Published platform limits (Meta developer docs, December 2026).
+meta:
+  private_replies_per_hour: 750     # private replies to comments on posts and Reels, per professional account
+  private_reply_window_days: 7      # one private reply per comment, within 7 days of the comment
+  bot_window_hours: 24              # standard messaging window for automated replies
+  human_agent_window_days: 7        # human_agent tag
+
+# The creator's own team: a small inbox.
+team:
+  replies_per_hour: 40
+  hours: [9, 19]                    # local time; the Reel goes live at 12:00
+  accuracy: 0.97
+  cost_per_reply_eur: 0.60
+
+# The LLM is simulated: these are assumptions, not measurements. The sensitivity study sweeps accuracy.
+llm:
+  accuracy: {optin: 0.98, ineligible: 0.80, product: 0.90, unknown: 0.70, faq: 0.93, order: 0.95, refund: 0.94,
+             collab: 0.96, praise: 0.99, spam: 0.88}
+  foreign_penalty: 0.03
+  forbidden_claim_rate: 0.01
+  latency_median_s: 1.6
+  latency_sigma: 0.45
+  concurrency: 16
+  tokens_in: 1100
+  tokens_out: 110
+  usd_per_mtok: {in: 1.0, out: 4.0}
+  sensitivity_scale: [0.8, 0.9, 1.0, 1.05]
+
+# What a served follower is worth, and how fast that decays with waiting (tau in minutes).
+outcomes:
+  optin: {lead: 0.60, order: 0.05, tau: 180}
+  ineligible: {lead: 0.45, tau: 180}
+  product: {order: 0.22, tau: 120}
+  faq: {lead: 0.10, order: 0.06, tau: 240}
+  unknown: {order: 0.04, tau: 720}
+  order: {saved_eur: 4.0, tau: 1440}
+  refund: {saved_eur: 6.0, tau: 2880}
+  collab: {saved_eur: 3.0, tau: 2880}
+  praise: {saved_eur: 0.02, tau: 600}
+  spam: {}
+penalties: {wrong_answer_eur: 2.0, violation_eur: 15.0, spam_reply_eur: 0.10}
+
+compiler:
+  synth_per_intent: 160
+  defaults: {tau_intent: 0.5, tau_ret: 0.5, tau_low: 0.2}
+  grid:
+    tau_intent: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+    tau_ret: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+    tau_low: [0.05, 0.1, 0.15, 0.2, 0.3]
+  typical_human_delay_min: 240
+  priority: {product: 3.0, optin: 2.0, ineligible: 2.0, faq: 1.5, unknown: 1.0, order: 1.0, refund: 1.0, collab: 1.0,
+             praise: 0.5, spam: 0.1}
+
+retrieval:
+  dims: 96
+  index: exact          # chosen from the benchmark: per-creator catalogs are small (see ADR 0003)
+
+bench:
+  sizes: [2000, 10000, 40000]
+  queries: 300
+  k: 10
+  hnsw: {M: 16, ef_construction: 80, ef_search: [16, 32, 64, 128]}
+  ivf: {nprobe: [1, 2, 4, 8, 16]}

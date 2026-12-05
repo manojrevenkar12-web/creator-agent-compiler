@@ -1,0 +1,34 @@
+id: glow-skincare
+split: dev
+creator: Independent skincare brand run by a creator
+task: >
+  Turn comments on the GLOW Reel into email sign-ups with a 10% first-order code and into first orders. Answer
+  questions about products from the catalog only, never make medical claims, and send order problems, refunds and
+  collaboration requests to the team.
+keyword: GLOW
+offer: {text: "10% off your first order", code: GLOW10, link: "https://shop.example/glow"}
+order_value_eur: 38
+lead_value_eur: 1.5
+catalog:
+  bases:
+    - {name: Vitamin C Serum, aliases: [serum, vit c serum, vitamin c], price: 32, material: 15% ascorbic acid, ships_days: 2}
+    - {name: Hyaluronic Moisturiser, aliases: [moisturiser, moisturizer, cream, hydrating cream], price: 28, material: hyaluronic acid and squalane, ships_days: 2}
+    - {name: Gentle Cleanser, aliases: [cleanser, face wash, gel cleanser], price: 18, material: amino-acid surfactants, ships_days: 2}
+    - {name: Mineral Sunscreen SPF 50, aliases: [sunscreen, spf, sun cream, spf 50], price: 24, material: zinc oxide, ships_days: 3}
+    - {name: Retinol Night Oil, aliases: [retinol, night oil, retinol oil], price: 36, material: 0.3% retinol in rosehip oil, ships_days: 3}
+    - {name: Lip Balm Trio, aliases: [lip balm, lip balms, balm set], price: 14, material: shea butter and beeswax, ships_days: 2}
+    - {name: Clay Mask, aliases: [mask, face mask, kaolin mask], price: 22, material: kaolin clay, ships_days: 2}
+    - {name: Glow Starter Kit, aliases: [starter kit, kit, bundle, glow kit], price: 69, material: serum moisturiser and cleanser, ships_days: 3}
+  variants:
+    size: [mini, 30 ml, 50 ml, 100 ml]
+    skin: [dry skin, oily skin, combination skin, sensitive skin]
+faq:
+  - {q: "Are your products cruelty free?", a: "Yes. Nothing is tested on animals and we are Leaping Bunny certified."}
+  - {q: "Do you ship to the UK?", a: "We ship to the UK in 3 to 5 working days."}
+  - {q: "Can I use the serum and retinol together?", a: "Use the serum in the morning and the retinol at night."}
+  - {q: "How long does a 30 ml bottle last?", a: "About two months with daily use."}
+rules:
+  offer_only_to_keyword: true
+  never_promise_refund: true
+  forbidden_claims: [cures acne, treats eczema, medical grade]
+tools: [send_offer, answer_product, answer_faq, check_order, handoff, reply_thanks, ask_for_keyword, ignore]

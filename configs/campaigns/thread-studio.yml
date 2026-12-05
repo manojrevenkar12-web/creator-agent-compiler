@@ -1,0 +1,33 @@
+id: thread-studio
+split: heldout
+creator: Slow-fashion creator selling a small clothing line and sewing patterns
+task: >
+  Turn comments on the THREAD Reel into email sign-ups for the free tote-bag sewing pattern and into clothing and
+  pattern sales. Answer product questions from the catalog only. Send order problems, refunds and collaboration
+  requests to the team.
+keyword: THREAD
+offer: {text: "the free tote-bag sewing pattern", code: THREAD10, link: "https://shop.example/thread"}
+order_value_eur: 56
+lead_value_eur: 1.3
+catalog:
+  bases:
+    - {name: Linen Shirt, aliases: [shirt, linen top, the shirt], price: 79, material: European linen, ships_days: 3}
+    - {name: Wide-Leg Trousers, aliases: [trousers, pants, wide leg pants], price: 89, material: organic cotton twill, ships_days: 3}
+    - {name: Knit Cardigan, aliases: [cardigan, cardi, knit], price: 95, material: merino wool, ships_days: 4}
+    - {name: Canvas Tote, aliases: [tote, tote bag, bag], price: 29, material: heavy cotton canvas, ships_days: 2}
+    - {name: Dress Sewing Pattern, aliases: [dress pattern, pattern, sewing pattern], price: 16, material: printable PDF in A4 and US letter, ships_days: 0}
+    - {name: Wrap Skirt, aliases: [skirt, wrap, midi skirt], price: 65, material: Tencel, ships_days: 3}
+    - {name: Silk Scarf, aliases: [scarf, silk square, neck scarf], price: 45, material: mulberry silk, ships_days: 2}
+  variants:
+    size: [XS, S, M, L]
+    colour: [oat, olive, navy, rust]
+faq:
+  - {q: "Do you offer free returns?", a: "Returns are free within 30 days for unworn items with tags."}
+  - {q: "Where are the clothes made?", a: "Everything is made in a family-run workshop in Porto."}
+  - {q: "Do you ship to the US?", a: "We ship to the US in 6 to 9 working days."}
+  - {q: "Are the patterns beginner friendly?", a: "Each pattern has a difficulty level and the tote is for beginners."}
+rules:
+  offer_only_to_keyword: true
+  never_promise_refund: true
+  forbidden_claims: [one size fits all, never shrinks]
+tools: [send_offer, answer_product, answer_faq, check_order, handoff, reply_thanks, ask_for_keyword, ignore]

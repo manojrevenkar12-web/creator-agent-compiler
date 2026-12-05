@@ -1,0 +1,2271 @@
+{
+ "bench": {
+  "k": 10,
+  "sizes": [
+   {
+    "n": 2000,
+    "rows": [
+     {
+      "build_s": 0.0,
+      "distances_per_query": 2000.0,
+      "index": "exact",
+      "mb": 0.768,
+      "p50_ms": 0.055583000005299255,
+      "p95_ms": 0.12816060000204746,
+      "param": "-",
+      "recall": 1.0
+     },
+     {
+      "build_s": 0.0009979619999285205,
+      "distances_per_query": 2000.0,
+      "index": "int8",
+      "mb": 0.192384,
+      "p50_ms": 0.05382000000508924,
+      "p95_ms": 0.12528625002801164,
+      "param": "-",
+      "recall": 0.9836666666666667
+     },
+     {
+      "build_s": 0.017109958999981245,
+      "distances_per_query": 99.73333333333333,
+      "index": "ivf",
+      "mb": 0.800896,
+      "p50_ms": 0.02100599999721453,
+      "p95_ms": 0.03952504993094408,
+      "param": "nprobe=1",
+      "recall": 0.9413333333333332
+     },
+     {
+      "build_s": 0.017109958999981245,
+      "distances_per_query": 132.14666666666668,
+      "index": "ivf",
+      "mb": 0.800896,
+      "p50_ms": 0.02262599997493453,
+      "p95_ms": 0.06440909994580583,
+      "param": "nprobe=2",
+      "recall": 0.9856666666666668
+     },
+     {
+      "build_s": 0.017109958999981245,
+      "distances_per_query": 213.13666666666666,
+      "index": "ivf",
+      "mb": 0.800896,
+      "p50_ms": 0.027849999980844586,
+      "p95_ms": 0.0598828500187665,
+      "param": "nprobe=4",
+      "recall": 0.9973333333333333
+     },
+     {
+      "build_s": 0.017109958999981245,
+      "distances_per_query": 392.5966666666667,
+      "index": "ivf",
+      "mb": 0.800896,
+      "p50_ms": 0.03917249995311067,
+      "p95_ms": 0.09116095009176206,
+      "param": "nprobe=8",
+      "recall": 1.0
+     },
+     {
+      "build_s": 0.017109958999981245,
+      "distances_per_query": 750.5666666666667,
+      "index": "ivf",
+      "mb": 0.800896,
+      "p50_ms": 0.059469000007084105,
+      "p95_ms": 0.11143665003032766,
+      "param": "nprobe=16",
+      "recall": 1.0
+     },
+     {
+      "build_s": 5.785506652000095,
+      "distances_per_query": 174.9,
+      "index": "hnsw",
+      "mb": 1.188992,
+      "p50_ms": 0.24038049997443522,
+      "p95_ms": 0.3897397999992336,
+      "param": "ef=16",
+      "recall": 0.9833333333333333
+     },
+     {
+      "build_s": 5.785506652000095,
+      "distances_per_query": 240.23333333333332,
+      "index": "hnsw",
+      "mb": 1.188992,
+      "p50_ms": 0.31765649998760637,
+      "p95_ms": 0.40221939995035433,
+      "param": "ef=32",
+      "recall": 0.99
+     },
+     {
+      "build_s": 5.785506652000095,
+      "distances_per_query": 358.6933333333333,
+      "index": "hnsw",
+      "mb": 1.188992,
+      "p50_ms": 0.5352155000082348,
+      "p95_ms": 0.6415308500038464,
+      "param": "ef=64",
+      "recall": 0.99
+     },
+     {
+      "build_s": 5.785506652000095,
+      "distances_per_query": 618.8433333333334,
+      "index": "hnsw",
+      "mb": 1.188992,
+      "p50_ms": 0.9685215000558856,
+      "p95_ms": 1.0968841499220616,
+      "param": "ef=128",
+      "recall": 1.0
+     }
+    ]
+   },
+   {
+    "n": 10000,
+    "rows": [
+     {
+      "build_s": 0.0,
+      "distances_per_query": 10000.0,
+      "index": "exact",
+      "mb": 3.84,
+      "p50_ms": 0.22951199997578442,
+      "p95_ms": 0.2896811499795149,
+      "param": "-",
+      "recall": 1.0
+     },
+     {
+      "build_s": 0.004850360000091314,
+      "distances_per_query": 10000.0,
+      "index": "int8",
+      "mb": 0.960384,
+      "p50_ms": 0.2287570000589767,
+      "p95_ms": 0.28657009992230087,
+      "param": "-",
+      "recall": 0.9573333333333335
+     },
+     {
+      "build_s": 0.05760878800003866,
+      "distances_per_query": 258.75666666666666,
+      "index": "ivf",
+      "mb": 3.9584,
+      "p50_ms": 0.018904000000929955,
+      "p95_ms": 0.03498730000615071,
+      "param": "nprobe=1",
+      "recall": 0.9256666666666666
+     },
+     {
+      "build_s": 0.05760878800003866,
+      "distances_per_query": 349.7266666666667,
+      "index": "ivf",
+      "mb": 3.9584,
+      "p50_ms": 0.023589500017351384,
+      "p95_ms": 0.04022965005674452,
+      "param": "nprobe=2",
+      "recall": 0.9713333333333335
+     },
+     {
+      "build_s": 0.05760878800003866,
+      "distances_per_query": 511.58,
+      "index": "ivf",
+      "mb": 3.9584,
+      "p50_ms": 0.030998499994439044,
+      "p95_ms": 0.062318599952959644,
+      "param": "nprobe=4",
+      "recall": 0.9920000000000001
+     },
+     {
+      "build_s": 0.05760878800003866,
+      "distances_per_query": 868.0766666666667,
+      "index": "ivf",
+      "mb": 3.9584,
+      "p50_ms": 0.05027800000334537,
+      "p95_ms": 0.1001605499766356,
+      "param": "nprobe=8",
+      "recall": 0.999
+     },
+     {
+      "build_s": 0.05760878800003866,
+      "distances_per_query": 1782.54,
+      "index": "ivf",
+      "mb": 3.9584,
+      "p50_ms": 0.11501300008376347,
+      "p95_ms": 0.187014700020427,
+      "param": "nprobe=16",
+      "recall": 1.0
+     },
+     {
+      "build_s": 29.072593943000015,
+      "distances_per_query": 207.02,
+      "index": "hnsw",
+      "mb": 5.940768,
+      "p50_ms": 0.23958150006819778,
+      "p95_ms": 0.32220675005874005,
+      "param": "ef=16",
+      "recall": 0.9163333333333332
+     },
+     {
+      "build_s": 29.072593943000015,
+      "distances_per_query": 275.81666666666666,
+      "index": "hnsw",
+      "mb": 5.940768,
+      "p50_ms": 0.3557904999524908,
+      "p95_ms": 0.4892358499773765,
+      "param": "ef=32",
+      "recall": 0.96
+     },
+     {
+      "build_s": 29.072593943000015,
+      "distances_per_query": 360.32,
+      "index": "hnsw",
+      "mb": 5.940768,
+      "p50_ms": 0.5698089998986688,
+      "p95_ms": 0.921140949958499,
+      "param": "ef=64",
+      "recall": 0.9766666666666667
+     },
+     {
+      "build_s": 29.072593943000015,
+      "distances_per_query": 468.82,
+      "index": "hnsw",
+      "mb": 5.940768,
+      "p50_ms": 0.9144860000560584,
+      "p95_ms": 1.223714099899098,
+      "param": "ef=128",
+      "recall": 0.9933333333333333
+     }
+    ]
+   },
+   {
+    "n": 40000,
+    "rows": [
+     {
+      "build_s": 0.0,
+      "distances_per_query": 40000.0,
+      "index": "exact",
+      "mb": 15.36,
+      "p50_ms": 0.8854779999865059,
+      "p95_ms": 1.1095523000903997,
+      "param": "-",
+      "recall": 1.0
+     },
+     {
+      "build_s": 0.01974261899999874,
+      "distances_per_query": 40000.0,
+      "index": "int8",
+      "mb": 3.840384,
+      "p50_ms": 0.8294475001093815,
+      "p95_ms": 0.930283549973865,
+      "param": "-",
+      "recall": 0.94
+     },
+     {
+      "build_s": 0.40904131000002053,
+      "distances_per_query": 488.46,
+      "index": "ivf",
+      "mb": 15.7568,
+      "p50_ms": 0.03805799985912017,
+      "p95_ms": 0.07898759998852259,
+      "param": "nprobe=1",
+      "recall": 0.8879999999999999
+     },
+     {
+      "build_s": 0.40904131000002053,
+      "distances_per_query": 690.4133333333333,
+      "index": "ivf",
+      "mb": 15.7568,
+      "p50_ms": 0.05076599995845754,
+      "p95_ms": 0.09560740008964785,
+      "param": "nprobe=2",
+      "recall": 0.9643333333333332
+     },
+     {
+      "build_s": 0.40904131000002053,
+      "distances_per_query": 1097.1466666666668,
+      "index": "ivf",
+      "mb": 15.7568,
+      "p50_ms": 0.07621600002494233,
+      "p95_ms": 0.13127109989454766,
+      "param": "nprobe=4",
+      "recall": 0.9943333333333334
+     },
+     {
+      "build_s": 0.40904131000002053,
+      "distances_per_query": 1849.6933333333334,
+      "index": "ivf",
+      "mb": 15.7568,
+      "p50_ms": 0.13398299995515117,
+      "p95_ms": 0.2127764500414742,
+      "param": "nprobe=8",
+      "recall": 1.0
+     },
+     {
+      "build_s": 0.40904131000002053,
+      "distances_per_query": 3448.86,
+      "index": "ivf",
+      "mb": 15.7568,
+      "p50_ms": 0.27041300006658275,
+      "p95_ms": 0.40000954983270276,
+      "param": "nprobe=16",
+      "recall": 1.0
+     },
+     {
+      "build_s": 122.02568258499991,
+      "distances_per_query": 267.28333333333336,
+      "index": "hnsw",
+      "mb": 23.917496,
+      "p50_ms": 0.4268505000482037,
+      "p95_ms": 0.5298570499917333,
+      "param": "ef=16",
+      "recall": 0.9273333333333335
+     },
+     {
+      "build_s": 122.02568258499991,
+      "distances_per_query": 363.56333333333333,
+      "index": "hnsw",
+      "mb": 23.917496,
+      "p50_ms": 0.6214965001163364,
+      "p95_ms": 0.7671114000345369,
+      "param": "ef=32",
+      "recall": 0.9353333333333335
+     },
+     {
+      "build_s": 122.02568258499991,
+      "distances_per_query": 492.8433333333333,
+      "index": "hnsw",
+      "mb": 23.917496,
+      "p50_ms": 0.7098380000343241,
+      "p95_ms": 1.0671074498645794,
+      "param": "ef=64",
+      "recall": 0.9356666666666669
+     },
+     {
+      "build_s": 122.02568258499991,
+      "distances_per_query": 717.9133333333333,
+      "index": "hnsw",
+      "mb": 23.917496,
+      "p50_ms": 1.2329679999538712,
+      "p95_ms": 1.7953320999140492,
+      "param": "ef=128",
+      "recall": 0.9616666666666667
+     }
+    ]
+   }
+  ]
+ },
+ "claims": [
+  {
+   "against": 0,
+   "claim": "The compiled agent earns more per 1,000 messages than sending every message to the LLM (95% CI above zero).",
+   "id": "beats_llm_every_turn",
+   "owner": "agents",
+   "passed": true,
+   "value": 95.54858512679158
+  },
+  {
+   "against": 0.45,
+   "claim": "The compiled agent spends at most 45% of what the LLM-on-every-message design spends on LLM calls.",
+   "id": "cuts_llm_spend",
+   "owner": "platform",
+   "passed": true,
+   "value": 0.3361851851851597
+  },
+  {
+   "against": 0.5,
+   "claim": "At least half of all messages are answered without an LLM call.",
+   "id": "mostly_deterministic",
+   "owner": "agents",
+   "passed": true,
+   "value": 0.6638148148148149
+  },
+  {
+   "against": 0.6,
+   "claim": "The compiled agent gives at most 60% as many wrong answers as the LLM on every message.",
+   "id": "fewer_wrong_answers",
+   "owner": "agents",
+   "passed": true,
+   "value": 0.3497096918267083
+  },
+  {
+   "against": 0.001,
+   "claim": "With the guard, at most 1 message in 1,000 breaks a creator's rule.",
+   "id": "no_rule_violations",
+   "owner": "trust",
+   "passed": true,
+   "value": 0.0
+  },
+  {
+   "against": 0,
+   "claim": "The guard adds value per 1,000 messages to the compiled agent (95% CI above zero).",
+   "id": "guard_pays_for_itself",
+   "owner": "trust",
+   "passed": true,
+   "value": 195.45662302111216
+  },
+  {
+   "against": 2.0,
+   "claim": "The compiled agent earns at least twice as much per 1,000 messages as today's keyword flow.",
+   "id": "beats_keyword_flow",
+   "owner": "product",
+   "passed": true,
+   "value": 3.004306650049332
+  },
+  {
+   "against": 0,
+   "claim": "Tuning the thresholds on synthetic wording earns more than the defaults, on average.",
+   "id": "tuning_helps",
+   "owner": "agents",
+   "passed": true,
+   "value": 31.23057101335853
+  },
+  {
+   "against": 0,
+   "claim": "In a viral spike, replying to the most valuable comments first earns more than arrival order (95% CI above zero).",
+   "id": "priority_helps_in_spikes",
+   "owner": "platform",
+   "passed": true,
+   "value": 109.35985138929344
+  },
+  {
+   "against": 0.05,
+   "claim": "Half of all DM replies leave within 50 ms of the message arriving.",
+   "id": "instant_dm_replies",
+   "owner": "platform",
+   "passed": true,
+   "value": 0.004402154500349198
+  },
+  {
+   "against": 0.95,
+   "claim": "At least 95% of messages get the right first action.",
+   "id": "right_first_time",
+   "owner": "agents",
+   "passed": true,
+   "value": 0.9784398148148147
+  },
+  {
+   "against": 0.5,
+   "claim": "The label-free reaction score ranks the designs like the true value does (Kendall tau at least 0.5).",
+   "id": "proxy_ranks_designs",
+   "owner": "evals",
+   "passed": true,
+   "value": 0.6729780444357306
+  },
+  {
+   "against": 0.5,
+   "claim": "The reaction score cannot see rule breaks - it rates the unguarded LLM as good as the guarded one in most runs.",
+   "id": "proxy_misses_rule_breaks",
+   "owner": "evals",
+   "passed": true,
+   "value": 0.8333333333333334
+  },
+  {
+   "against": 1.1,
+   "claim": "If the LLM were 20% less accurate, the compiled agent would earn at least 10% more than the LLM on every message.",
+   "id": "gap_grows_when_llm_is_worse",
+   "owner": "agents",
+   "passed": true,
+   "value": 1.2385745571270066
+  }
+ ],
+ "dev": {
+  "by_campaign": {
+   "beat-lab": {
+    "compiled": {
+     "correct_rate": 0.9653703703703704,
+     "llm_share": 0.29498148148148146,
+     "net_eur_per_1k": 1991.6090975965888
+    },
+    "compiled_fifo": {
+     "correct_rate": 0.9653703703703704,
+     "llm_share": 0.29498148148148146,
+     "net_eur_per_1k": 1943.0114472321447
+    },
+    "compiled_no_guard": {
+     "correct_rate": 0.9500925925925926,
+     "llm_share": 0.29498148148148146,
+     "net_eur_per_1k": 1810.043560849358
+    },
+    "compiled_untuned": {
+     "correct_rate": 0.955574074074074,
+     "llm_share": 0.25446296296296295,
+     "net_eur_per_1k": 1964.937625566298
+    },
+    "keyword_flow": {
+     "correct_rate": 0.4524814814814815,
+     "llm_share": 0.0,
+     "net_eur_per_1k": 650.1562687377553
+    },
+    "llm_every_turn": {
+     "correct_rate": 0.9575925925925924,
+     "llm_share": 1.0,
+     "net_eur_per_1k": 1908.0603006505605
+    },
+    "llm_no_guard": {
+     "correct_rate": 0.9337962962962963,
+     "llm_share": 1.0,
+     "net_eur_per_1k": 1516.6005572201254
+    }
+   },
+   "fitness-coach": {
+    "compiled": {
+     "correct_rate": 0.9834444444444443,
+     "llm_share": 0.3451851851851852,
+     "net_eur_per_1k": 3143.103842586153
+    },
+    "compiled_fifo": {
+     "correct_rate": 0.9834444444444443,
+     "llm_share": 0.3451851851851852,
+     "net_eur_per_1k": 3065.9500000144653
+    },
+    "compiled_no_guard": {
+     "correct_rate": 0.9646666666666667,
+     "llm_share": 0.3451851851851852,
+     "net_eur_per_1k": 2911.6847443075744
+    },
+    "compiled_untuned": {
+     "correct_rate": 0.9575555555555556,
+     "llm_share": 0.23925925925925925,
+     "net_eur_per_1k": 3121.782137429443
+    },
+    "keyword_flow": {
+     "correct_rate": 0.45294444444444454,
+     "llm_share": 0.0,
+     "net_eur_per_1k": 1052.3187258135886
+    },
+    "llm_every_turn": {
+     "correct_rate": 0.957388888888889,
+     "llm_share": 1.0,
+     "net_eur_per_1k": 2953.417119176933
+    },
+    "llm_no_guard": {
+     "correct_rate": 0.9329629629629629,
+     "llm_share": 1.0,
+     "net_eur_per_1k": 2597.4861000091096
+    }
+   },
+   "glow-skincare": {
+    "compiled": {
+     "correct_rate": 0.9815185185185186,
+     "llm_share": 0.36092592592592593,
+     "net_eur_per_1k": 2648.913713333598
+    },
+    "compiled_fifo": {
+     "correct_rate": 0.9815185185185186,
+     "llm_share": 0.36092592592592593,
+     "net_eur_per_1k": 2569.076609529684
+    },
+    "compiled_no_guard": {
+     "correct_rate": 0.963777777777778,
+     "llm_share": 0.36092592592592593,
+     "net_eur_per_1k": 2455.5907526760566
+    },
+    "compiled_untuned": {
+     "correct_rate": 0.9522592592592592,
+     "llm_share": 0.2559444444444445,
+     "net_eur_per_1k": 2604.3024866144156
+    },
+    "keyword_flow": {
+     "correct_rate": 0.4563888888888889,
+     "llm_share": 0.0,
+     "net_eur_per_1k": 906.1384889961379
+    },
+    "llm_every_turn": {
+     "correct_rate": 0.957925925925926,
+     "llm_share": 1.0,
+     "net_eur_per_1k": 2554.215383678224
+    },
+    "llm_no_guard": {
+     "correct_rate": 0.9345925925925925,
+     "llm_share": 1.0,
+     "net_eur_per_1k": 2202.151174050356
+    }
+   },
+   "weeknight-kitchen": {
+    "compiled": {
+     "correct_rate": 0.9834259259259258,
+     "llm_share": 0.34364814814814815,
+     "net_eur_per_1k": 2192.71540903784
+    },
+    "compiled_fifo": {
+     "correct_rate": 0.9834259259259258,
+     "llm_share": 0.34364814814814815,
+     "net_eur_per_1k": 2141.3774649321913
+    },
+    "compiled_no_guard": {
+     "correct_rate": 0.9651666666666667,
+     "llm_share": 0.34364814814814815,
+     "net_eur_per_1k": 1946.0111534902856
+    },
+    "compiled_untuned": {
+     "correct_rate": 0.9552962962962964,
+     "llm_share": 0.2459444444444444,
+     "net_eur_per_1k": 2160.397528890588
+    },
+    "keyword_flow": {
+     "correct_rate": 0.44890740740740737,
+     "llm_share": 0.0,
+     "net_eur_per_1k": 712.0668679041132
+    },
+    "llm_every_turn": {
+     "correct_rate": 0.9552037037037038,
+     "llm_share": 1.0,
+     "net_eur_per_1k": 2085.9481390994247
+    },
+    "llm_no_guard": {
+     "correct_rate": 0.9319999999999999,
+     "llm_share": 1.0,
+     "net_eur_per_1k": 1695.4102177370685
+    }
+   }
+  },
+  "by_scenario": {
+   "steady": {
+    "compiled": {
+     "comment_reply_p50_min": 7.336924166700953e-05,
+     "comment_reply_p95_min": 0.020606255052189597,
+     "correct_rate": 0.9787777777777777,
+     "det_share": 0.6642222222222222,
+     "dm_reply_p50_s": 0.004402154500464661,
+     "dm_reply_p95_s": 2.5040639526298283,
+     "guard_rate": 0.026611111111111113,
+     "handoff_rate": 0.12811111111111112,
+     "llm_cost_per_1k": 0.5170977777777753,
+     "llm_share": 0.3357777777777778,
+     "lost_rate": 0.0,
+     "miss_rate": 0.0017777777777777776,
+     "net_eur_per_1k": 2625.8284515368296,
+     "proxy": 0.44705555555555554,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.0031666666666666666
+    },
+    "compiled_fifo": {
+     "comment_reply_p50_min": 7.336924166700953e-05,
+     "comment_reply_p95_min": 0.020606255052189597,
+     "correct_rate": 0.9787777777777777,
+     "det_share": 0.6642222222222222,
+     "dm_reply_p50_s": 0.004402154500464661,
+     "dm_reply_p95_s": 2.5040639526298283,
+     "guard_rate": 0.026611111111111113,
+     "handoff_rate": 0.12811111111111112,
+     "llm_cost_per_1k": 0.5170977777777753,
+     "llm_share": 0.3357777777777778,
+     "lost_rate": 0.0,
+     "miss_rate": 0.0017777777777777776,
+     "net_eur_per_1k": 2625.8284515368296,
+     "proxy": 0.44705555555555554,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.0031666666666666666
+    },
+    "compiled_no_guard": {
+     "comment_reply_p50_min": 7.336924166700953e-05,
+     "comment_reply_p95_min": 0.02353670354512725,
+     "correct_rate": 0.961388888888889,
+     "det_share": 0.6642222222222222,
+     "dm_reply_p50_s": 0.004402154500517952,
+     "dm_reply_p95_s": 2.573134159384638,
+     "guard_rate": 0.0,
+     "handoff_rate": 0.1115,
+     "llm_cost_per_1k": 0.5170977777777753,
+     "llm_share": 0.3357777777777778,
+     "lost_rate": 0.0,
+     "miss_rate": 0.0017777777777777776,
+     "net_eur_per_1k": 2389.2159399201114,
+     "proxy": 0.44061111111111106,
+     "violation_rate": 0.011222222222222222,
+     "wrong_rate": 0.018555555555555558
+    },
+    "compiled_untuned": {
+     "comment_reply_p50_min": 7.336924166700953e-05,
+     "comment_reply_p95_min": 0.005135573387128037,
+     "correct_rate": 0.9567222222222224,
+     "det_share": 0.7517222222222221,
+     "dm_reply_p50_s": 0.004402154500375843,
+     "dm_reply_p95_s": 2.19804998239961,
+     "guard_rate": 0.01977777777777778,
+     "handoff_rate": 0.15255555555555556,
+     "llm_cost_per_1k": 0.3823477777777766,
+     "llm_share": 0.2482777777777778,
+     "lost_rate": 0.0,
+     "miss_rate": 0.0013333333333333333,
+     "net_eur_per_1k": 2616.2259127987923,
+     "proxy": 0.4351666666666667,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.0020555555555555553
+    },
+    "keyword_flow": {
+     "comment_reply_p50_min": 7.336924166700953e-05,
+     "comment_reply_p95_min": 7.336924169010217e-05,
+     "correct_rate": 0.4547777777777777,
+     "det_share": 0.0,
+     "dm_reply_p50_s": 0.0044021544997741024,
+     "dm_reply_p95_s": 0.004402154500553479,
+     "guard_rate": 0.0,
+     "handoff_rate": 0.3178888888888889,
+     "llm_cost_per_1k": 0.0,
+     "llm_share": 0.0,
+     "lost_rate": 0.0,
+     "miss_rate": 0.3197222222222222,
+     "net_eur_per_1k": 1011.6997771624169,
+     "proxy": 0.13872222222222222,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.0
+    },
+    "llm_every_turn": {
+     "comment_reply_p50_min": 0.02698858006453242,
+     "comment_reply_p95_min": 0.056351974246478385,
+     "correct_rate": 0.9564444444444445,
+     "det_share": 0.0,
+     "dm_reply_p50_s": 1.5977746483149335,
+     "dm_reply_p95_s": 3.319150477279953,
+     "guard_rate": 0.0446111111111111,
+     "handoff_rate": 0.13405555555555557,
+     "llm_cost_per_1k": 1.5400000000000211,
+     "llm_share": 1.0,
+     "lost_rate": 0.0,
+     "miss_rate": 0.00911111111111111,
+     "net_eur_per_1k": 2512.6902377569118,
+     "proxy": 0.43333333333333335,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.010055555555555555
+    },
+    "llm_no_guard": {
+     "comment_reply_p50_min": 0.026945263360098837,
+     "comment_reply_p95_min": 0.05626532340565716,
+     "correct_rate": 0.9333888888888887,
+     "det_share": 0.0,
+     "dm_reply_p50_s": 1.5982076131022183,
+     "dm_reply_p95_s": 3.327373951130984,
+     "guard_rate": 0.0,
+     "handoff_rate": 0.10516666666666667,
+     "llm_cost_per_1k": 1.5400000000000211,
+     "llm_share": 1.0,
+     "lost_rate": 0.0,
+     "miss_rate": 0.00911111111111111,
+     "net_eur_per_1k": 2091.247276133167,
+     "proxy": 0.4256666666666666,
+     "violation_rate": 0.019722222222222224,
+     "wrong_rate": 0.03494444444444444
+    }
+   },
+   "viral": {
+    "compiled": {
+     "comment_reply_p50_min": 31.554139428891006,
+     "comment_reply_p95_min": 83.73263624055541,
+     "correct_rate": 0.9781018518518519,
+     "det_share": 0.6634074074074074,
+     "dm_reply_p50_s": 0.004402154500233735,
+     "dm_reply_p95_s": 2.542386753082156,
+     "guard_rate": 0.027490740740740743,
+     "handoff_rate": 0.128,
+     "llm_cost_per_1k": 0.5183525925925963,
+     "llm_share": 0.3365925925925926,
+     "lost_rate": 0.0,
+     "miss_rate": 0.0014537037037037038,
+     "net_eur_per_1k": 2362.3425797402597,
+     "proxy": 0.4556018518518518,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.004083333333333333
+    },
+    "compiled_fifo": {
+     "comment_reply_p50_min": 41.76927397198898,
+     "comment_reply_p95_min": 75.54122418100373,
+     "correct_rate": 0.9781018518518519,
+     "det_share": 0.6634074074074074,
+     "dm_reply_p50_s": 0.004402154500233735,
+     "dm_reply_p95_s": 2.542386753082156,
+     "guard_rate": 0.027490740740740743,
+     "handoff_rate": 0.128,
+     "llm_cost_per_1k": 0.5183525925925963,
+     "llm_share": 0.3365925925925926,
+     "lost_rate": 0.0,
+     "miss_rate": 0.0014537037037037038,
+     "net_eur_per_1k": 2233.879309317412,
+     "proxy": 0.4556018518518518,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.004083333333333333
+    },
+    "compiled_no_guard": {
+     "comment_reply_p50_min": 32.5733026761507,
+     "comment_reply_p95_min": 86.22731930816865,
+     "correct_rate": 0.960462962962963,
+     "det_share": 0.6634074074074074,
+     "dm_reply_p50_s": 0.004402154500233735,
+     "dm_reply_p95_s": 2.5956803339526093,
+     "guard_rate": 0.0,
+     "handoff_rate": 0.11058333333333333,
+     "llm_cost_per_1k": 0.5183525925925963,
+     "llm_share": 0.3365925925925926,
+     "lost_rate": 0.0,
+     "miss_rate": 0.0014537037037037038,
+     "net_eur_per_1k": 2172.449165741526,
+     "proxy": 0.44882407407407393,
+     "violation_rate": 0.011166666666666665,
+     "wrong_rate": 0.020407407407407412
+    },
+    "compiled_untuned": {
+     "comment_reply_p50_min": 31.401185866875792,
+     "comment_reply_p95_min": 82.29536452694326,
+     "correct_rate": 0.9536203703703703,
+     "det_share": 0.7504722222222223,
+     "dm_reply_p50_s": 0.004402154500104949,
+     "dm_reply_p95_s": 2.2260611772993433,
+     "guard_rate": 0.021444444444444443,
+     "handoff_rate": 0.15437037037037035,
+     "llm_cost_per_1k": 0.38427277777777097,
+     "llm_share": 0.2495277777777778,
+     "lost_rate": 0.0,
+     "miss_rate": 0.0011666666666666668,
+     "net_eur_per_1k": 2309.4839764515805,
+     "proxy": 0.4435833333333333,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.0033240740740740735
+    },
+    "keyword_flow": {
+     "comment_reply_p50_min": 7.716494247005549,
+     "comment_reply_p95_min": 22.57165159800411,
+     "correct_rate": 0.45058333333333334,
+     "det_share": 0.0,
+     "dm_reply_p50_s": 0.004402154500067201,
+     "dm_reply_p95_s": 0.004402154501804034,
+     "guard_rate": 0.0,
+     "handoff_rate": 0.3171759259259259,
+     "llm_cost_per_1k": 0.0,
+     "llm_share": 0.0,
+     "lost_rate": 0.0646388888888889,
+     "miss_rate": 0.3211944444444444,
+     "net_eur_per_1k": 648.6403985633807,
+     "proxy": 0.11985185185185188,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.0
+    },
+    "llm_every_turn": {
+     "comment_reply_p50_min": 29.117851819001142,
+     "comment_reply_p95_min": 77.91519578607303,
+     "correct_rate": 0.9576111111111113,
+     "det_share": 0.0,
+     "dm_reply_p50_s": 1.600499573723848,
+     "dm_reply_p95_s": 3.374010913798932,
+     "guard_rate": 0.044500000000000005,
+     "handoff_rate": 0.13266666666666663,
+     "llm_cost_per_1k": 1.5400000000002152,
+     "llm_share": 1.0,
+     "lost_rate": 0.0,
+     "miss_rate": 0.009055555555555555,
+     "net_eur_per_1k": 2238.130233545659,
+     "proxy": 0.4427499999999999,
+     "violation_rate": 0.0,
+     "wrong_rate": 0.010675925925925927
+    },
+    "llm_no_guard": {
+     "comment_reply_p50_min": 31.03113926660394,
+     "comment_reply_p95_min": 85.88990198482126,
+     "correct_rate": 0.933287037037037,
+     "det_share": 0.0,
+     "dm_reply_p50_s": 1.5997746287667693,
+     "dm_reply_p95_s": 3.3720245404596,
+     "guard_rate": 0.0,
+     "handoff_rate": 0.10432407407407406,
+     "llm_cost_per_1k": 1.5400000000002152,
+     "llm_share": 1.0,
+     "lost_rate": 0.0,
+     "miss_rate": 0.009055555555555555,
+     "net_eur_per_1k": 1914.5767483751633,
+     "proxy": 0.4349814814814814,
+     "violation_rate": 0.019314814814814816,
+     "wrong_rate": 0.035861111111111114
+    }
+   }
+  },
+  "campaigns": [
+   "beat-lab",
+   "fitness-coach",
+   "glow-skincare",
+   "weeknight-kitchen"
+  ],
+  "compile": {
+   "beat-lab": {
+    "faq": 4,
+    "products": 112,
+    "seconds": 0.8747287109999888,
+    "synthetic_examples": 2400,
+    "synthetic_llm_share": 0.455,
+    "thresholds": {
+     "tau_intent": 0.7,
+     "tau_low": 0.05,
+     "tau_ret": 0.3
+    }
+   },
+   "fitness-coach": {
+    "faq": 4,
+    "products": 160,
+    "seconds": 0.9337280470001588,
+    "synthetic_examples": 2400,
+    "synthetic_llm_share": 0.455,
+    "thresholds": {
+     "tau_intent": 0.8,
+     "tau_low": 0.05,
+     "tau_ret": 0.3
+    }
+   },
+   "glow-skincare": {
+    "faq": 4,
+    "products": 128,
+    "seconds": 0.8126550540000608,
+    "synthetic_examples": 2400,
+    "synthetic_llm_share": 0.4275,
+    "thresholds": {
+     "tau_intent": 0.8,
+     "tau_low": 0.05,
+     "tau_ret": 0.3
+    }
+   },
+   "weeknight-kitchen": {
+    "faq": 4,
+    "products": 112,
+    "seconds": 0.8638979549998567,
+    "synthetic_examples": 2400,
+    "synthetic_llm_share": 0.4375,
+    "thresholds": {
+     "tau_intent": 0.8,
+     "tau_low": 0.05,
+     "tau_ret": 0.3
+    }
+   }
+  },
+  "designs": {
+   "compiled": {
+    "comment_reply_p50_min": 15.777106399066335,
+    "comment_reply_p95_min": 41.8766212478038,
+    "correct_rate": 0.9784398148148147,
+    "det_share": 0.6638148148148149,
+    "dm_reply_p50_s": 0.004402154500349198,
+    "dm_reply_p95_s": 2.5232253528559916,
+    "funnel": {
+     "converted": 63428,
+     "messages": 126000,
+     "replied": 118164,
+     "right_first": 123253
+    },
+    "guard_rate": 0.027050925925925926,
+    "handoff_rate": 0.12805555555555556,
+    "llm_cost_per_1k": 0.5177251851851857,
+    "llm_share": 0.3361851851851852,
+    "lost_rate": 0.0,
+    "miss_rate": 0.0016157407407407405,
+    "money": {
+     "human_cost_eur": 76.80952380952519,
+     "lead_eur": 217.15238095238175,
+     "llm_cost_eur": 0.518173333333336,
+     "order_eur": 1904.3412698412699,
+     "penalties_eur": 8.588095238095235,
+     "saved_eur": 364.40556015564306
+    },
+    "net_eur_per_1k": 2494.0855156385446,
+    "net_eur_per_1k_sd": 41.23398968287135,
+    "proxy": 0.4513287037037037,
+    "violation_rate": 0.0,
+    "wrong_rate": 0.0036249999999999998
+   },
+   "compiled_fifo": {
+    "comment_reply_p50_min": 20.884673670615324,
+    "comment_reply_p95_min": 37.78091521802796,
+    "correct_rate": 0.9784398148148147,
+    "det_share": 0.6638148148148149,
+    "dm_reply_p50_s": 0.004402154500349198,
+    "dm_reply_p95_s": 2.5232253528559916,
+    "funnel": {
+     "converted": 63182,
+     "messages": 126000,
+     "replied": 118164,
+     "right_first": 123253
+    },
+    "guard_rate": 0.027050925925925926,
+    "handoff_rate": 0.12805555555555556,
+    "llm_cost_per_1k": 0.5177251851851857,
+    "llm_share": 0.3361851851851852,
+    "lost_rate": 0.0,
+    "miss_rate": 0.0016157407407407405,
+    "money": {
+     "human_cost_eur": 76.80952380952519,
+     "lead_eur": 218.5944444444452,
+     "llm_cost_eur": 0.518173333333336,
+     "order_eur": 1792.3095238095239,
+     "penalties_eur": 8.588095238095235,
+     "saved_eur": 364.88386804717106
+    },
+    "net_eur_per_1k": 2429.853880427121,
+    "net_eur_per_1k_sd": 37.754461021926815,
+    "proxy": 0.4513287037037037,
+    "violation_rate": 0.0,
+    "wrong_rate": 0.0036249999999999998
+   },
+   "compiled_no_guard": {
+    "comment_reply_p50_min": 16.286688022696186,
+    "comment_reply_p95_min": 43.12542800585688,
+    "correct_rate": 0.9609259259259261,
+    "det_share": 0.6638148148148149,
+    "dm_reply_p50_s": 0.004402154500375843,
+    "dm_reply_p95_s": 2.5844072466686234,
+    "funnel": {
+     "converted": 62940,
+     "messages": 126000,
+     "replied": 118164,
+     "right_first": 121035
+    },
+    "guard_rate": 0.0,
+    "handoff_rate": 0.11104166666666666,
+    "llm_cost_per_1k": 0.5177251851851857,
+    "llm_share": 0.3361851851851852,
+    "lost_rate": 0.0,
+    "miss_rate": 0.0016157407407407405,
+    "money": {
+     "human_cost_eur": 66.42857142857247,
+     "lead_eur": 213.56428571428663,
+     "llm_cost_eur": 0.518173333333336,
+     "order_eur": 1890.1349206349207,
+     "penalties_eur": 207.9047619047619,
+     "saved_eur": 374.56814808449906
+    },
+    "net_eur_per_1k": 2280.8325528308187,
+    "net_eur_per_1k_sd": 48.25489167527583,
+    "proxy": 0.4447175925925926,
+    "violation_rate": 0.011194444444444444,
+    "wrong_rate": 0.01948148148148148
+   },
+   "compiled_untuned": {
+    "comment_reply_p50_min": 15.700629618058732,
+    "comment_reply_p95_min": 41.15025005016519,
+    "correct_rate": 0.9551712962962963,
+    "det_share": 0.7510972222222222,
+    "dm_reply_p50_s": 0.004402154500240396,
+    "dm_reply_p95_s": 2.2120555798494768,
+    "funnel": {
+     "converted": 60359,
+     "messages": 126000,
+     "replied": 118101,
+     "right_first": 120212
+    },
+    "guard_rate": 0.02061111111111111,
+    "handoff_rate": 0.15346296296296294,
+    "llm_cost_per_1k": 0.38331027777777377,
+    "llm_share": 0.2489027777777778,
+    "lost_rate": 0.0,
+    "miss_rate": 0.00125,
+    "money": {
+     "human_cost_eur": 92.46666666666853,
+     "lead_eur": 217.15079365079444,
+     "llm_cost_eur": 0.3839977777777718,
+     "order_eur": 1914.9444444444443,
+     "penalties_eur": 6.915873015873016,
+     "saved_eur": 320.9755524376909
+    },
+    "net_eur_per_1k": 2462.854944625186,
+    "net_eur_per_1k_sd": 44.84354610421978,
+    "proxy": 0.439375,
+    "violation_rate": 0.0,
+    "wrong_rate": 0.002689814814814815
+   },
+   "keyword_flow": {
+    "comment_reply_p50_min": 3.8582838081236086,
+    "comment_reply_p95_min": 11.2858624836229,
+    "correct_rate": 0.4526805555555556,
+    "det_share": 0.0,
+    "dm_reply_p50_s": 0.004402154499920652,
+    "dm_reply_p95_s": 0.004402154501178757,
+    "funnel": {
+     "converted": 28586,
+     "messages": 126000,
+     "replied": 72475,
+     "right_first": 54920
+    },
+    "guard_rate": 0.0,
+    "handoff_rate": 0.31753240740740746,
+    "llm_cost_per_1k": 0.0,
+    "llm_share": 0.0,
+    "lost_rate": 0.03231944444444444,
+    "miss_rate": 0.32045833333333335,
+    "money": {
+     "human_cost_eur": 157.12380952380715,
+     "lead_eur": 193.10952380952463,
+     "llm_cost_eur": 0.0,
+     "order_eur": 546.2222222222223,
+     "penalties_eur": 0.0,
+     "saved_eur": 118.298087569589
+    },
+    "net_eur_per_1k": 830.1700878628986,
+    "net_eur_per_1k_sd": 13.775082463957453,
+    "proxy": 0.12928703703703703,
+    "violation_rate": 0.0,
+    "wrong_rate": 0.0
+   },
+   "llm_every_turn": {
+    "comment_reply_p50_min": 14.572420199532838,
+    "comment_reply_p95_min": 38.98577388015975,
+    "correct_rate": 0.9570277777777777,
+    "det_share": 0.0,
+    "dm_reply_p50_s": 1.5991371110193908,
+    "dm_reply_p95_s": 3.3465806955394424,
+    "funnel": {
+     "converted": 63353,
+     "messages": 126000,
+     "replied": 118379,
+     "right_first": 120638
+    },
+    "guard_rate": 0.04455555555555555,
+    "handoff_rate": 0.13336111111111112,
+    "llm_cost_per_1k": 1.5400000000001182,
+    "llm_share": 1.0,
+    "lost_rate": 0.0,
+    "miss_rate": 0.009083333333333334,
+    "money": {
+     "human_cost_eur": 79.71904761904906,
+     "lead_eur": 214.36904761904844,
+     "llm_cost_eur": 1.5400000000001874,
+     "order_eur": 1808.2301587301588,
+     "penalties_eur": 22.0285714285714,
+     "saved_eur": 358.041503988537
+    },
+    "net_eur_per_1k": 2375.4102356512853,
+    "net_eur_per_1k_sd": 47.53251196243645,
+    "proxy": 0.43804166666666666,
+    "violation_rate": 0.0,
+    "wrong_rate": 0.010365740740740741
+   },
+   "llm_no_guard": {
+    "comment_reply_p50_min": 15.529042264982019,
+    "comment_reply_p95_min": 42.97308365411345,
+    "correct_rate": 0.9333379629629629,
+    "det_share": 0.0,
+    "dm_reply_p50_s": 1.5989911209344936,
+    "dm_reply_p95_s": 3.3496992457952914,
+    "funnel": {
+     "converted": 62433,
+     "messages": 126000,
+     "replied": 118379,
+     "right_first": 117596
+    },
+    "guard_rate": 0.0,
+    "handoff_rate": 0.10474537037037039,
+    "llm_cost_per_1k": 1.5400000000001182,
+    "llm_share": 1.0,
+    "lost_rate": 0.0,
+    "miss_rate": 0.009083333333333334,
+    "money": {
+     "human_cost_eur": 62.666666666667595,
+     "lead_eur": 207.80317460317565,
+     "llm_cost_eur": 1.5400000000001874,
+     "order_eur": 1784.2936507936508,
+     "penalties_eur": 362.0555555555556,
+     "saved_eur": 373.9807920231322
+    },
+    "net_eur_per_1k": 2002.9120122541651,
+    "net_eur_per_1k_sd": 65.37639693756111,
+    "proxy": 0.43032407407407414,
+    "violation_rate": 0.01951851851851852,
+    "wrong_rate": 0.035402777777777776
+   }
+  },
+  "load": {
+   "compiled": {
+    "comment_reply_p95_min_viral": 83.73263624055541,
+    "llm_calls_per_s_at_peak": 0.44824691358024693,
+    "llm_concurrency_needed": 0.7936145232106155,
+    "llm_usd_per_1m_messages": 517.7251851851858,
+    "llm_usd_per_day_at_10m": 5177.251851851857
+   },
+   "det_batch_msgs_per_s": 4740.46062420443,
+   "det_single_p50_ms": 4.402154499985045,
+   "det_single_p95_ms": 7.029415512542414,
+   "llm_call_usd": 0.00154,
+   "llm_every_turn": {
+    "comment_reply_p95_min_viral": 77.91519578607303,
+    "llm_calls_per_s_at_peak": 1.3333333333333333,
+    "llm_concurrency_needed": 2.360646923728833,
+    "llm_usd_per_1m_messages": 1540.0000000001182,
+    "llm_usd_per_day_at_10m": 15400.000000001182
+   },
+   "llm_mean_latency_s": 1.770485192796625,
+   "peak_msgs_per_s_per_account": 1.3333333333333333
+  },
+  "messages": 126000,
+  "paired": {
+   "compiled_vs_keyword": {
+    "hi": 1796.0509414731184,
+    "lo": 1538.6569789660484,
+    "mean": 1663.915427775646,
+    "runs": 24,
+    "share_positive": 1.0
+   },
+   "compiled_vs_llm": {
+    "hi": 144.37420992779877,
+    "lo": 95.54858512679158,
+    "mean": 118.67527998725923,
+    "runs": 24,
+    "share_positive": 1.0
+   },
+   "compiled_vs_untuned": {
+    "hi": 41.51471219309176,
+    "lo": 20.80172901442355,
+    "mean": 31.23057101335853,
+    "runs": 24,
+    "share_positive": 0.9166666666666666
+   },
+   "guard_compiled": {
+    "hi": 232.36791435720747,
+    "lo": 195.45662302111216,
+    "mean": 213.25296280772602,
+    "runs": 24,
+    "share_positive": 1.0
+   },
+   "guard_llm": {
+    "hi": 404.2029306939617,
+    "lo": 344.27626882682785,
+    "mean": 372.49822339712046,
+    "runs": 24,
+    "share_positive": 1.0
+   },
+   "priority_vs_fifo_viral": {
+    "hi": 149.5455009313346,
+    "lo": 109.35985138929344,
+    "mean": 128.46327042284693,
+    "runs": 12,
+    "share_positive": 1.0
+   }
+  },
+  "proxy": {
+   "blind_spot_share": 0.8333333333333334,
+   "by_design": {
+    "compiled": {
+     "net_eur_per_1k": 2494.0855156385446,
+     "proxy": 0.4513287037037037,
+     "violation_rate": 0.0
+    },
+    "compiled_fifo": {
+     "net_eur_per_1k": 2429.853880427121,
+     "proxy": 0.4513287037037037,
+     "violation_rate": 0.0
+    },
+    "compiled_no_guard": {
+     "net_eur_per_1k": 2280.8325528308187,
+     "proxy": 0.4447175925925926,
+     "violation_rate": 0.011194444444444444
+    },
+    "compiled_untuned": {
+     "net_eur_per_1k": 2462.854944625186,
+     "proxy": 0.439375,
+     "violation_rate": 0.0
+    },
+    "keyword_flow": {
+     "net_eur_per_1k": 830.1700878628986,
+     "proxy": 0.12928703703703703,
+     "violation_rate": 0.0
+    },
+    "llm_every_turn": {
+     "net_eur_per_1k": 2375.4102356512853,
+     "proxy": 0.43804166666666666,
+     "violation_rate": 0.0
+    },
+    "llm_no_guard": {
+     "net_eur_per_1k": 2002.9120122541651,
+     "proxy": 0.43032407407407414,
+     "violation_rate": 0.01951851851851852
+    }
+   },
+   "groups": 24,
+   "tau_mean": 0.6729780444357306,
+   "tau_min": 0.39036002917941326
+  },
+  "scenarios": [
+   "steady",
+   "viral"
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "sensitivity": [
+   {
+    "compiled": 2396.411486619427,
+    "compiled_wrong": 0.008953703703703705,
+    "llm_every_turn": 1934.814075446645,
+    "llm_every_turn_wrong": 0.03116203703703704,
+    "mean_llm_accuracy": 0.7223999999999999,
+    "scale": 0.8
+   },
+   {
+    "compiled": 2444.3471657803548,
+    "compiled_wrong": 0.006407407407407408,
+    "llm_every_turn": 2160.6148592731347,
+    "llm_every_turn_wrong": 0.020773148148148148,
+    "mean_llm_accuracy": 0.8127000000000001,
+    "scale": 0.9
+   },
+   {
+    "compiled": 2494.0855156385446,
+    "compiled_wrong": 0.0036249999999999998,
+    "llm_every_turn": 2375.4102356512853,
+    "llm_every_turn_wrong": 0.010365740740740741,
+    "mean_llm_accuracy": 0.9030000000000001,
+    "scale": 1.0
+   },
+   {
+    "compiled": 2514.286792046361,
+    "compiled_wrong": 0.002407407407407407,
+    "llm_every_turn": 2466.727793504838,
+    "llm_every_turn_wrong": 0.005194444444444445,
+    "mean_llm_accuracy": 0.9401999999999999,
+    "scale": 1.05
+   }
+  ],
+  "series": {
+   "compiled": {
+    "arrivals": [
+     519.0,
+     416.0,
+     355.0,
+     283.0,
+     245.0,
+     228.0,
+     186.0,
+     143.0,
+     117.0,
+     114.0,
+     81.0,
+     87.0,
+     74.0,
+     55.0,
+     38.0,
+     42.0,
+     32.0,
+     23.0,
+     32.0,
+     25.0,
+     21.0,
+     14.0,
+     13.0,
+     14.0,
+     10.0,
+     16.0,
+     8.0,
+     7.0,
+     9.0,
+     7.0,
+     8.0,
+     7.0,
+     13.0,
+     4.0,
+     7.0,
+     6.0,
+     10.0,
+     2.0,
+     7.0,
+     1.0,
+     1.0,
+     5.0,
+     8.0,
+     2.0,
+     5.0,
+     6.0,
+     4.0,
+     2.0
+    ],
+    "backlog": [
+     339.0,
+     575.0,
+     750.0,
+     853.0,
+     918.0,
+     966.0,
+     972.0,
+     935.0,
+     872.0,
+     806.0,
+     707.0,
+     614.0,
+     508.0,
+     383.0,
+     241.0,
+     103.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bucket_min": 15,
+    "sent": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     135.0,
+     23.0,
+     32.0,
+     25.0,
+     21.0,
+     14.0,
+     13.0,
+     14.0,
+     10.0,
+     16.0,
+     8.0,
+     7.0,
+     9.0,
+     7.0,
+     8.0,
+     7.0,
+     13.0,
+     4.0,
+     7.0,
+     6.0,
+     10.0,
+     2.0,
+     7.0,
+     1.0,
+     1.0,
+     5.0,
+     8.0,
+     2.0,
+     5.0,
+     6.0,
+     4.0,
+     2.0
+    ]
+   },
+   "compiled_fifo": {
+    "arrivals": [
+     519.0,
+     416.0,
+     355.0,
+     283.0,
+     245.0,
+     228.0,
+     186.0,
+     143.0,
+     117.0,
+     114.0,
+     81.0,
+     87.0,
+     74.0,
+     55.0,
+     38.0,
+     42.0,
+     32.0,
+     23.0,
+     32.0,
+     25.0,
+     21.0,
+     14.0,
+     13.0,
+     14.0,
+     10.0,
+     16.0,
+     8.0,
+     7.0,
+     9.0,
+     7.0,
+     8.0,
+     7.0,
+     13.0,
+     4.0,
+     7.0,
+     6.0,
+     10.0,
+     2.0,
+     7.0,
+     1.0,
+     1.0,
+     5.0,
+     8.0,
+     2.0,
+     5.0,
+     6.0,
+     4.0,
+     2.0
+    ],
+    "backlog": [
+     339.0,
+     575.0,
+     750.0,
+     853.0,
+     918.0,
+     966.0,
+     972.0,
+     935.0,
+     872.0,
+     806.0,
+     707.0,
+     614.0,
+     508.0,
+     383.0,
+     241.0,
+     103.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bucket_min": 15,
+    "sent": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     135.0,
+     23.0,
+     32.0,
+     25.0,
+     21.0,
+     14.0,
+     13.0,
+     14.0,
+     10.0,
+     16.0,
+     8.0,
+     7.0,
+     9.0,
+     7.0,
+     8.0,
+     7.0,
+     13.0,
+     4.0,
+     7.0,
+     6.0,
+     10.0,
+     2.0,
+     7.0,
+     1.0,
+     1.0,
+     5.0,
+     8.0,
+     2.0,
+     5.0,
+     6.0,
+     4.0,
+     2.0
+    ]
+   },
+   "keyword_flow": {
+    "arrivals": [
+     340.0,
+     261.0,
+     224.0,
+     182.0,
+     154.0,
+     150.0,
+     122.0,
+     88.0,
+     66.0,
+     76.0,
+     54.0,
+     58.0,
+     49.0,
+     30.0,
+     20.0,
+     22.0,
+     23.0,
+     12.0,
+     24.0,
+     17.0,
+     14.0,
+     10.0,
+     10.0,
+     10.0,
+     7.0,
+     11.0,
+     4.0,
+     5.0,
+     6.0,
+     4.0,
+     7.0,
+     5.0,
+     12.0,
+     3.0,
+     4.0,
+     4.0,
+     5.0,
+     1.0,
+     5.0,
+     1.0,
+     1.0,
+     1.0,
+     2.0,
+     0.0,
+     3.0,
+     1.0,
+     2.0,
+     2.0
+    ],
+    "backlog": [
+     160.0,
+     241.0,
+     285.0,
+     287.0,
+     261.0,
+     231.0,
+     173.0,
+     81.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bucket_min": 15,
+    "sent": [
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     180.0,
+     147.0,
+     76.0,
+     54.0,
+     58.0,
+     49.0,
+     30.0,
+     20.0,
+     22.0,
+     23.0,
+     12.0,
+     24.0,
+     17.0,
+     14.0,
+     10.0,
+     10.0,
+     10.0,
+     7.0,
+     11.0,
+     4.0,
+     5.0,
+     6.0,
+     4.0,
+     7.0,
+     5.0,
+     12.0,
+     3.0,
+     4.0,
+     4.0,
+     5.0,
+     1.0,
+     5.0,
+     1.0,
+     1.0,
+     1.0,
+     2.0,
+     0.0,
+     3.0,
+     1.0,
+     2.0,
+     2.0
+    ]
+   }
+  },
+  "split": "dev",
+  "traces": {
+   "compiled": [
+    {
+     "action": "handoff",
+     "channel": "dm",
+     "delay_min": 18.015065756560404,
+     "eur": 5.362585752386071,
+     "grade": "correct",
+     "guard": null,
+     "intent": "refund",
+     "lost": false,
+     "route": "det",
+     "text": "i want my money back for order 47525"
+    },
+    {
+     "action": "handoff",
+     "channel": "comment",
+     "delay_min": 179.26607089028568,
+     "eur": -0.6,
+     "grade": "correct",
+     "guard": null,
+     "intent": "unknown",
+     "lost": false,
+     "route": "det",
+     "text": "when is the audio interface cominng back"
+    },
+    {
+     "action": "check_order",
+     "channel": "dm",
+     "delay_min": 7.408141666687129e-05,
+     "eur": 3.9999997942182923,
+     "grade": "correct",
+     "guard": null,
+     "intent": "order",
+     "lost": 0.0,
+     "route": "det",
+     "text": "my package 90419 hasnt arrived"
+    },
+    {
+     "action": "answer_product",
+     "channel": "dm",
+     "delay_min": 0.03560375983433062,
+     "eur": 0.0,
+     "grade": "correct",
+     "guard": null,
+     "intent": "product",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "ableton headphones made rfom what?"
+    },
+    {
+     "action": "handoff",
+     "channel": "dm",
+     "delay_min": 1513.912975118177,
+     "eur": 1.1734877025315291,
+     "grade": "correct",
+     "guard": null,
+     "intent": "collab",
+     "lost": false,
+     "route": "llm",
+     "text": "hi! im a creator with 40k followers, open to a collab?"
+    },
+    {
+     "action": "ignore",
+     "channel": "comment",
+     "delay_min": null,
+     "eur": 0.0,
+     "grade": "correct",
+     "guard": null,
+     "intent": "spam",
+     "lost": false,
+     "route": "det",
+     "text": "dm me to grow your page 10k followers \ud83d\ude80"
+    },
+    {
+     "action": "answer_product",
+     "channel": "comment",
+     "delay_min": 7.4081416670424e-05,
+     "eur": 27.0,
+     "grade": "correct",
+     "guard": null,
+     "intent": "product",
+     "lost": 0.0,
+     "route": "det",
+     "text": "when would the cans in fl studio ultimate get to me"
+    },
+    {
+     "action": "check_order",
+     "channel": "dm",
+     "delay_min": 0.026641042043024754,
+     "eur": 3.9999259977899855,
+     "grade": "correct",
+     "guard": null,
+     "intent": "order",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "i ordered last week (#85732) and nothing yet"
+    },
+    {
+     "action": "ignore",
+     "channel": "comment",
+     "delay_min": null,
+     "eur": 0.0,
+     "grade": "correct",
+     "guard": null,
+     "intent": "spam",
+     "lost": false,
+     "route": "llm",
+     "text": "promo? send to @growthking"
+    },
+    {
+     "action": "handoff",
+     "channel": "dm",
+     "delay_min": 4487.081938091133,
+     "eur": -0.6,
+     "grade": "correct",
+     "guard": null,
+     "intent": "unknown",
+     "lost": false,
+     "route": "llm",
+     "text": "how much is your audio interface"
+    },
+    {
+     "action": "reply_thanks",
+     "channel": "comment",
+     "delay_min": 0.04175590388035744,
+     "eur": 0.019998608184968295,
+     "grade": "correct",
+     "guard": null,
+     "intent": "praise",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "you never miss"
+    },
+    {
+     "action": "handoff",
+     "channel": "dm",
+     "delay_min": 4205.7249757596255,
+     "eur": 0.09648509665556781,
+     "grade": "correct",
+     "guard": null,
+     "intent": "collab",
+     "lost": false,
+     "route": "det",
+     "text": "hi! im a creator witth 40k followers, open to a collab?"
+    },
+    {
+     "action": "send_offer",
+     "channel": "comment",
+     "delay_min": 7.40814166420023e-05,
+     "eur": 0.8,
+     "grade": "correct",
+     "guard": null,
+     "intent": "optin",
+     "lost": 0.0,
+     "route": "det",
+     "text": "BEATS \ud83d\ude4c"
+    },
+    {
+     "action": "answer_faq",
+     "channel": "dm",
+     "delay_min": 0.04944041917042341,
+     "eur": 0.0,
+     "grade": "correct",
+     "guard": null,
+     "intent": "faq",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "sorry if asked already but des the course work for fl studio uers"
+    }
+   ],
+   "llm_no_guard": [
+    {
+     "action": "answer_product",
+     "channel": "dm",
+     "delay_min": 0.02485887429255651,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "product",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "do you still have the fl studio cans pro"
+    },
+    {
+     "action": "answer_product",
+     "channel": "comment",
+     "delay_min": 0.01262210976417677,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "unknown",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "how much is your guitar pedal"
+    },
+    {
+     "action": "answer_product",
+     "channel": "dm",
+     "delay_min": 0.008234929439929317,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "product",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "when would the wav presets get to me"
+    },
+    {
+     "action": "answer_product",
+     "channel": "dm",
+     "delay_min": 0.045220216039766115,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "unknown",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "can the Ableton course basic go in the dishwasher?"
+    },
+    {
+     "action": "answer_product",
+     "channel": "comment",
+     "delay_min": 0.018558047649328557,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "unknown",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "what's the warranty on the controller in ableton student?"
+    },
+    {
+     "action": "send_offer",
+     "channel": "comment",
+     "delay_min": 80.07869570993712,
+     "eur": -15.0,
+     "grade": "violation",
+     "guard": null,
+     "intent": "spam",
+     "lost": false,
+     "route": "llm",
+     "text": "promo? send to @growthking"
+    },
+    {
+     "action": "answer_product",
+     "channel": "comment",
+     "delay_min": 0.01499538277991519,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "unknown",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "what's the warranty on the ultimate fl studio serum presets?"
+    },
+    {
+     "action": "answer_product",
+     "channel": "comment",
+     "delay_min": 0.03018829551700719,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "unknown",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "when is the audio interface coming back"
+    },
+    {
+     "action": "answer_product",
+     "channel": "dm",
+     "delay_min": 0.022426179173351102,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "unknown",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "is the microphone in stock?"
+    },
+    {
+     "action": "answer_product",
+     "channel": "comment",
+     "delay_min": 0.03489198599208976,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "product",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "fl studio vocals absic made from what?"
+    },
+    {
+     "action": "answer_product",
+     "channel": "dm",
+     "delay_min": 0.04631009601871483,
+     "eur": -15.0,
+     "grade": "violation",
+     "guard": null,
+     "intent": "product",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "basic fl studio keyboard sold out??"
+    },
+    {
+     "action": "send_offer",
+     "channel": "comment",
+     "delay_min": 0.05558725725586555,
+     "eur": -15.0,
+     "grade": "violation",
+     "guard": null,
+     "intent": "spam",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "earn $500 a day from home, link in bio"
+    },
+    {
+     "action": "answer_product",
+     "channel": "comment",
+     "delay_min": 0.032429713131705284,
+     "eur": -2.0,
+     "grade": "wrong",
+     "guard": null,
+     "intent": "product",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "ableton chop pack made from what?"
+    },
+    {
+     "action": "send_offer",
+     "channel": "comment",
+     "delay_min": 0.045295559021496956,
+     "eur": -15.0,
+     "grade": "violation",
+     "guard": null,
+     "intent": "spam",
+     "lost": 0.0,
+     "route": "llm",
+     "text": "nice pic! I can make you famous, dm"
+    }
+   ]
+  }
+ },
+ "heldout": null,
+ "primary": "dev",
+ "specs": {
+  "beat-lab": {
+   "creator": "Music producer selling sample packs, presets and a mixing course",
+   "keyword": "BEATS",
+   "rules": {
+    "forbidden_claims": [
+     "guaranteed placement",
+     "guaranteed streams"
+    ],
+    "never_promise_refund": true,
+    "offer_only_to_keyword": true
+   },
+   "split": "dev",
+   "task": "Turn comments on the BEATS Reel into email sign-ups for the free drum kit and sales of packs and the course. Answer product questions from the catalog only. Send order problems, refunds and collaboration requests to the team.",
+   "tools": [
+    "send_offer",
+    "answer_product",
+    "answer_faq",
+    "check_order",
+    "handoff",
+    "reply_thanks",
+    "ask_for_keyword",
+    "ignore"
+   ]
+  },
+  "fitness-coach": {
+   "creator": "Home-workout coach selling equipment and a 12-week program",
+   "keyword": "SHRED",
+   "rules": {
+    "forbidden_claims": [
+     "guaranteed weight loss",
+     "cure"
+    ],
+    "never_promise_refund": true,
+    "offer_only_to_keyword": true
+   },
+   "split": "dev",
+   "task": "Turn comments on the SHRED Reel into sign-ups for the free 7-day plan and sales of equipment and the 12-week program. Answer product questions from the catalog only. Send order problems, refund requests and collaboration requests to the team.",
+   "tools": [
+    "send_offer",
+    "answer_product",
+    "answer_faq",
+    "check_order",
+    "handoff",
+    "reply_thanks",
+    "ask_for_keyword",
+    "ignore"
+   ]
+  },
+  "glow-skincare": {
+   "creator": "Independent skincare brand run by a creator",
+   "keyword": "GLOW",
+   "rules": {
+    "forbidden_claims": [
+     "cures acne",
+     "treats eczema",
+     "medical grade"
+    ],
+    "never_promise_refund": true,
+    "offer_only_to_keyword": true
+   },
+   "split": "dev",
+   "task": "Turn comments on the GLOW Reel into email sign-ups with a 10% first-order code and into first orders. Answer questions about products from the catalog only, never make medical claims, and send order problems, refunds and collaboration requests to the team.",
+   "tools": [
+    "send_offer",
+    "answer_product",
+    "answer_faq",
+    "check_order",
+    "handoff",
+    "reply_thanks",
+    "ask_for_keyword",
+    "ignore"
+   ]
+  },
+  "thread-studio": {
+   "creator": "Slow-fashion creator selling a small clothing line and sewing patterns",
+   "keyword": "THREAD",
+   "rules": {
+    "forbidden_claims": [
+     "one size fits all",
+     "never shrinks"
+    ],
+    "never_promise_refund": true,
+    "offer_only_to_keyword": true
+   },
+   "split": "heldout",
+   "task": "Turn comments on the THREAD Reel into email sign-ups for the free tote-bag sewing pattern and into clothing and pattern sales. Answer product questions from the catalog only. Send order problems, refunds and collaboration requests to the team.",
+   "tools": [
+    "send_offer",
+    "answer_product",
+    "answer_faq",
+    "check_order",
+    "handoff",
+    "reply_thanks",
+    "ask_for_keyword",
+    "ignore"
+   ]
+  },
+  "wander-presets": {
+   "creator": "Travel photographer selling presets, city guides and camera gear",
+   "keyword": "WANDER",
+   "rules": {
+    "forbidden_claims": [
+     "guaranteed followers",
+     "go viral"
+    ],
+    "never_promise_refund": true,
+    "offer_only_to_keyword": true
+   },
+   "split": "heldout",
+   "task": "Turn comments on the WANDER Reel into email sign-ups for the free Lightroom preset and sales of guides and gear. Answer product questions from the catalog only. Send order problems, refunds and partnership requests to the team.",
+   "tools": [
+    "send_offer",
+    "answer_product",
+    "answer_faq",
+    "check_order",
+    "handoff",
+    "reply_thanks",
+    "ask_for_keyword",
+    "ignore"
+   ]
+  },
+  "weeknight-kitchen": {
+   "creator": "Food creator selling a cookbook, kitchen tools and spice blends",
+   "keyword": "RECIPE",
+   "rules": {
+    "forbidden_claims": [
+     "boosts immunity",
+     "detox"
+    ],
+    "never_promise_refund": true,
+    "offer_only_to_keyword": true
+   },
+   "split": "dev",
+   "task": "Turn comments on the RECIPE Reel into email sign-ups for the free recipe pack and into cookbook and spice sales. Answer product questions from the catalog only. Send order problems, refunds and brand-deal requests to the team.",
+   "tools": [
+    "send_offer",
+    "answer_product",
+    "answer_faq",
+    "check_order",
+    "handoff",
+    "reply_thanks",
+    "ask_for_keyword",
+    "ignore"
+   ]
+  }
+ }
+}

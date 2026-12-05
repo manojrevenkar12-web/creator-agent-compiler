@@ -1,0 +1,32 @@
+id: wander-presets
+split: heldout
+creator: Travel photographer selling presets, city guides and camera gear
+task: >
+  Turn comments on the WANDER Reel into email sign-ups for the free Lightroom preset and sales of guides and gear.
+  Answer product questions from the catalog only. Send order problems, refunds and partnership requests to the team.
+keyword: WANDER
+offer: {text: "the free Golden Hour Lightroom preset", code: WANDER15, link: "https://shop.example/wander"}
+order_value_eur: 34
+lead_value_eur: 1.0
+catalog:
+  bases:
+    - {name: Golden Hour Preset Pack, aliases: [presets, preset pack, golden hour presets, lightroom presets], price: 25, material: 12 Lightroom presets, ships_days: 0}
+    - {name: Lisbon City Guide, aliases: [lisbon guide, guide, city guide], price: 15, material: 64-page PDF with maps, ships_days: 0}
+    - {name: Travel Tripod, aliases: [tripod, mini tripod, carbon tripod], price: 89, material: carbon fibre, ships_days: 4}
+    - {name: Camera Sling Bag, aliases: [sling, camera bag, bag], price: 69, material: recycled nylon, ships_days: 3}
+    - {name: ND Filter Kit, aliases: [nd filters, filters, filter kit], price: 59, material: optical glass, ships_days: 3}
+    - {name: Photo Editing Course, aliases: [course, editing course, lightroom course], price: 89, material: 6 hours of video, ships_days: 0}
+    - {name: Lens Cleaning Kit, aliases: [cleaning kit, lens kit, cleaner], price: 14, material: microfibre and blower, ships_days: 2}
+  variants:
+    edition: [mobile, desktop, pro, bundle]
+    tone: [warm, moody, film, bright]
+faq:
+  - {q: "Do the presets work on the Lightroom mobile app?", a: "Yes. Every pack includes DNG files for mobile."}
+  - {q: "Do you ship to Japan?", a: "We ship to Japan in 6 to 10 working days."}
+  - {q: "Can I use the presets for client work?", a: "Yes. The licence covers commercial client work."}
+  - {q: "Is the guide updated?", a: "The guide was updated this year and updates are free."}
+rules:
+  offer_only_to_keyword: true
+  never_promise_refund: true
+  forbidden_claims: [guaranteed followers, go viral]
+tools: [send_offer, answer_product, answer_faq, check_order, handoff, reply_thanks, ask_for_keyword, ignore]

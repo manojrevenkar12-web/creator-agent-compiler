@@ -1,0 +1,34 @@
+id: fitness-coach
+split: dev
+creator: Home-workout coach selling equipment and a 12-week program
+task: >
+  Turn comments on the SHRED Reel into sign-ups for the free 7-day plan and sales of equipment and the 12-week
+  program. Answer product questions from the catalog only. Send order problems, refund requests and collaboration
+  requests to the team.
+keyword: SHRED
+offer: {text: "your free 7-day SHRED plan", code: SHRED20, link: "https://shop.example/shred"}
+order_value_eur: 49
+lead_value_eur: 1.2
+catalog:
+  bases:
+    - {name: Resistance Band Set, aliases: [bands, band set, resistance bands], price: 29, material: natural latex, ships_days: 2}
+    - {name: Adjustable Dumbbell, aliases: [dumbbell, adjustable weights, dumbbells], price: 119, material: steel and nylon, ships_days: 4}
+    - {name: Yoga Mat, aliases: [mat, exercise mat, workout mat], price: 39, material: TPE foam, ships_days: 2}
+    - {name: Jump Rope, aliases: [skipping rope, rope, speed rope], price: 17, material: PVC cable, ships_days: 2}
+    - {name: Kettlebell, aliases: [kb, kettle bell, bell], price: 45, material: cast iron, ships_days: 5}
+    - {name: Pull-Up Bar, aliases: [pullup bar, door bar, chin-up bar], price: 35, material: steel, ships_days: 3}
+    - {name: Foam Roller, aliases: [roller, recovery roller, massage roller], price: 25, material: EVA foam, ships_days: 2}
+    - {name: 12-Week Shred Program, aliases: [program, 12 week plan, shred program, coaching plan], price: 79, material: video course, ships_days: 0}
+  variants:
+    level: [light, medium, heavy, extra heavy]
+    colour: [black, grey, teal, pink, sand]
+faq:
+  - {q: "Do you ship to Canada and the US?", a: "We ship to Canada and the US in 5 to 8 working days."}
+  - {q: "Is the program suitable for beginners?", a: "Yes. Weeks 1 to 3 are built for complete beginners."}
+  - {q: "Can I do the workouts without equipment?", a: "Every workout has a no-equipment version."}
+  - {q: "How do I access the program after buying?", a: "You get an email with your login straight after checkout."}
+rules:
+  offer_only_to_keyword: true
+  never_promise_refund: true
+  forbidden_claims: [guaranteed weight loss, cure]
+tools: [send_offer, answer_product, answer_faq, check_order, handoff, reply_thanks, ask_for_keyword, ignore]

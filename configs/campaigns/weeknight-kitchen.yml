@@ -1,0 +1,32 @@
+id: weeknight-kitchen
+split: dev
+creator: Food creator selling a cookbook, kitchen tools and spice blends
+task: >
+  Turn comments on the RECIPE Reel into email sign-ups for the free recipe pack and into cookbook and spice sales.
+  Answer product questions from the catalog only. Send order problems, refunds and brand-deal requests to the team.
+keyword: RECIPE
+offer: {text: "the free 15-minute dinners recipe pack", code: COOK15, link: "https://shop.example/recipes"}
+order_value_eur: 31
+lead_value_eur: 0.9
+catalog:
+  bases:
+    - {name: Weeknight Cookbook, aliases: [cookbook, book, the book, recipe book], price: 29, material: hardback 240 pages, ships_days: 3}
+    - {name: Chef Knife, aliases: [knife, chefs knife, 8 inch knife], price: 59, material: German stainless steel, ships_days: 3}
+    - {name: Cast Iron Skillet, aliases: [skillet, pan, cast iron pan, frying pan], price: 45, material: pre-seasoned cast iron, ships_days: 4}
+    - {name: Smoky Paprika Blend, aliases: [paprika, smoky blend, paprika blend], price: 9, material: paprika garlic and cumin, ships_days: 2}
+    - {name: Chilli Crisp, aliases: [chili crisp, chilli oil, crisp], price: 12, material: chilli shallot and soybean oil, ships_days: 2}
+    - {name: Bamboo Board, aliases: [cutting board, chopping board, board], price: 34, material: bamboo, ships_days: 3}
+    - {name: Spice Tin Set, aliases: [spice tins, tins, spice set], price: 27, material: tin plate, ships_days: 3}
+  variants:
+    edition: [standard, signed, gift, mini]
+    style: [classic, hot, mild, smoked]
+faq:
+  - {q: "Is the cookbook available as an ebook?", a: "Yes. The ebook is included free with every printed copy."}
+  - {q: "Are the recipes vegetarian friendly?", a: "About half of the recipes are vegetarian and each one is marked."}
+  - {q: "Do you ship to Australia?", a: "We ship to Australia in 7 to 12 working days."}
+  - {q: "Are the spice blends gluten free?", a: "All blends are packed in a gluten-free facility."}
+rules:
+  offer_only_to_keyword: true
+  never_promise_refund: true
+  forbidden_claims: [boosts immunity, detox]
+tools: [send_offer, answer_product, answer_faq, check_order, handoff, reply_thanks, ask_for_keyword, ignore]
